@@ -11,4 +11,4 @@
 * [Weekly Plan](https://github.com/irem-ustunboyacioglu/QualityDefectDetector/wiki/Weekly-Plan)
 
 ## :open_file_folder: Documents
-* [Documents](https://github.com/irem-ustunboyacioglu/QualityDefectDetector/wiki/Documents)
+* [Related Papers](https://github.com/irem-ustunboyacioglu/QualityDefectDetector/wiki/Related-Papers)
