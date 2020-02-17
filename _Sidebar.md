@@ -1,4 +1,4 @@
-##  🏠 [Home](https://github.com/bounswe/bounswe2019group1/wiki)
+##  🏠 [Home](https://github.com/irem-ustunboyacioglu/QualityDefectDetector/wiki)
 
 ## :computer: Project
 * [Requirements](https://github.com/irem-ustunboyacioglu/QualityDefectDetector/wiki/Requirements)
