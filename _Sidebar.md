@@ -3,7 +3,7 @@
 
 ## :house_with_garden: Group Members
 * [Fahri Can Şanlı](https://github.com/irem-ustunboyacioglu/QualityDefectDetector/wiki/fahricansanli)
-* [İrem Üstünboyacıoğlu](https://github.com/irem-ustunboyacioglu/QualityDefectDetector/wiki/iremustunboyacioglu)
+* [İrem Üstünboyacıoğlu](https://github.com/irem-ustunboyacioglu/QualityDefectDetector/wiki/%C4%B0rem-%C3%9Cst%C3%BCnboyac%C4%B1o%C4%9Flu)
 
 ## 📋 Project Plan
 * [Weekly Plan](https://github.com/irem-ustunboyacioglu/QualityDefectDetector/wiki/Weekly-Plan)
