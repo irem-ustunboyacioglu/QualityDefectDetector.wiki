@@ -4,7 +4,7 @@
 * [Requirements](https://github.com/irem-ustunboyacioglu/QualityDefectDetector/wiki/Requirements)
 
 ## :house_with_garden: Group Members
-* [Fahri Can Şanlı](https://github.com/irem-ustunboyacioglu/QualityDefectDetector/wiki/fahricansanli)
+* [Fahri Can Şanlı](https://github.com/irem-ustunboyacioglu/QualityDefectDetector/wiki/Fahri-Can-Sanli)
 * [İrem Üstünboyacıoğlu](https://github.com/irem-ustunboyacioglu/QualityDefectDetector/wiki/%C4%B0rem-%C3%9Cst%C3%BCnboyac%C4%B1o%C4%9Flu)
 
 ## 📋 Project Plan
