@@ -1,3 +1,5 @@
+##  🏠 [Home](https://github.com/bounswe/bounswe2019group1/wiki)
+
 ## :computer: Project
 * [Requirements](https://github.com/irem-ustunboyacioglu/QualityDefectDetector/wiki/Requirements)
 
